@@ -1493,7 +1493,7 @@ WEAPON_STATS = {
     doi_atow_m3greasegun = { Damage = 36, Recoil = 0.95, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_sten = { Damage = 34, Recoil = 0.95, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_m1918a2 = { Damage = 55, Recoil = 1.9, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    doi_atow_bren = { Damage = 55, Recoil = 1.7, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    doi_atow_bren = { Damage = 55, Recoil = 1.7, MaxSpreadInc = 0.04, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     doi_atow_m1919a6 = { Damage = 55,  RPM = 640, Recoil = 1.6, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
     doi_atow_vickers = { Damage = 55, RPM = 550, Recoil = 1.2, AimSpread = 0.02, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
     doi_atow_m1912 = { Damage = 17, Recoil = 3, Range = 15, Falloff = 0.8 },
