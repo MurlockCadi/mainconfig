@@ -1188,7 +1188,29 @@ ROLES = {
                 Prefix = "SN"
             }
         }
-    }
+    },
+    STAFF = {
+        NiceName = "Staff",
+        Prefix = "STAFF",
+        Color = Color(200, 200, 200, 255),
+        Description = "Server staff. Not on either side.",
+        Order = 99,
+        Team = "staff",
+        Ranks = {
+            {ID = 1, Name = "Staff", Rank_Prefix = "STF", ModelsAllowed = { "models/player/gman_high.mdl" }, WeaponsAllowed = {}},
+        },
+        Classes = {
+            {
+                Name = "Staff",
+                Default = true,
+                Core = true,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {},
+                Prefix = ""
+            },
+        }
+    },
 }
 DEFAULT_ROLE = "DIVISION_29TH"
 DIVISION_KICK_TO = { allies = "DIVISION_29TH", axis = "DIVISION_21ST" }
