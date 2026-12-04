@@ -170,13 +170,13 @@ VEHICLE_DAMAGE = {
     },
     Guns = {
         MinDamage = 1000,
-        ["Super Heavy Tanks"]         = 3.4,
-        ["Heavy Tanks"]               = 3,
-        ["Tank Destroyers"]           = 2.6,
-        ["Medium Tanks"]              = 2.8,
-        ["Light Medium Tanks"]        = 2.4,
-        ["Armed Mechanized Vehicles"] = 1.4,
-        ["Light Tanks"]               = 2,
+        ["Super Heavy Tanks"]         = 8,
+        ["Heavy Tanks"]               = 6,
+        ["Tank Destroyers"]           = 4.8,
+        ["Medium Tanks"]              = 5,
+        ["Light Medium Tanks"]        = 4,
+        ["Armed Mechanized Vehicles"] = 2,
+        ["Light Tanks"]               = 3,
     },
     RocketHits = {
         ["Super Heavy Tanks"]         = 8,
@@ -1188,7 +1188,29 @@ ROLES = {
                 Prefix = "SN"
             }
         }
-    }
+    },
+    STAFF = {
+        NiceName = "Staff",
+        Prefix = "STAFF",
+        Color = Color(200, 200, 200, 255),
+        Description = "Server staff. Not on either side.",
+        Order = 99,
+        Team = "staff",
+        Ranks = {
+            {ID = 1, Name = "Staff", Rank_Prefix = "STF", ModelsAllowed = { "models/player/gman_high.mdl" }, WeaponsAllowed = {}},
+        },
+        Classes = {
+            {
+                Name = "Staff",
+                Default = true,
+                Core = true,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {},
+                Prefix = ""
+            },
+        }
+    },
 }
 DEFAULT_ROLE = "DIVISION_29TH"
 DIVISION_KICK_TO = { allies = "DIVISION_29TH", axis = "DIVISION_21ST" }
@@ -1492,9 +1514,9 @@ WEAPON_STATS = {
     doi_atow_m1928a1 = { Damage = 36, Recoil = 1.1, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_m3greasegun = { Damage = 36, Recoil = 0.95, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_sten = { Damage = 34, Recoil = 0.95, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    doi_atow_m1918a2 = { Damage = 55, Recoil = 1.9, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    doi_atow_bren = { Damage = 55, Recoil = 1.7, MaxSpreadInc = 0.04, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    doi_atow_m1919a6 = { Damage = 55,  RPM = 640, Recoil = 1.6, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
+    doi_atow_m1918a2 = { Damage = 55, Recoil = 1.6, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    doi_atow_bren = { Damage = 55, RPM = 550, Recoil = 1.7, MaxSpreadInc = 0.04, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    doi_atow_m1919a6 = { Damage = 55, RPM = 640, Recoil = 1.6, HorizontalRecoilMod = 1.2, Range = 80, Falloff = 0.2 },
     doi_atow_vickers = { Damage = 55, RPM = 550, Recoil = 1.2, AimSpread = 0.02, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
     doi_atow_m1912 = { Damage = 17, Recoil = 3, Range = 15, Falloff = 0.8 },
     doi_atow_ithaca37 = { Damage = 17, Recoil = 2.8, Range = 15, Falloff = 0.8 },
@@ -1525,8 +1547,8 @@ WEAPON_STATS = {
     doi_atow_mp40 = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_stg44 = { Damage = 42, Recoil = 1.35, HorizontalRecoilMod = 0.9, Range = 60, Falloff = 0.25 },
     doi_atow_fg42 = { Damage = 55, Recoil = 1.9, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    doi_atow_mg42 = { Damage = 50, RPM = 900, Recoil = 1.9, SpreadPerShot = 0.01, MaxSpreadInc = 0.08, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
-    doi_atow_mg34 = { Damage = 55, Recoil = 2.05, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
+    doi_atow_mg42 = { Damage = 50, RPM = 900, Recoil = 1.8, SpreadPerShot = 0.01, MaxSpreadInc = 0.06, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
+    doi_atow_mg34 = { Damage = 55, Recoil = 2, HorizontalRecoilMod = 1.2, Range = 80, Falloff = 0.2 },
     doi_atow_g98 = { Damage = 80, Recoil = 1.75, Range = 150, Falloff = 0.1 },
     g41 = { Damage = 52, Recoil = 2.05, HipSpread = 0.05, MaxSpreadInc = 0.065, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
     gerat03 = { Damage = 52, Recoil = 1.95, HipSpread = 0.05, MaxSpreadInc = 0.065, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
@@ -1556,7 +1578,7 @@ WEAPON_STATS = {
     cw_berettam1 = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     cw_1918_30 = { Damage = 36, Recoil = 1.4, HorizontalRecoilMod = 0.85, Range = 50, Falloff = 0.25 },
     cw_ovp1918 = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    cw_villarperosa = { Damage = 35, Recoil = 1, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    cw_villarperosa = { Damage = 30, Recoil = 1.5, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     cw_bredamod30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     cw_perinom = { Damage = 55, Recoil = 2.05, AimSpread = 0.008, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
     cw_berettam1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
