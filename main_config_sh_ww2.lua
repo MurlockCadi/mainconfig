@@ -141,7 +141,7 @@ RESPAWN_TIMERS_IMPERIUMRP = {
     ["Tank Destroyers"]           = 800,
     ["Medium Tanks"]              = 950,
     ["Heavy Tanks"]               = 1900,
-    ["Super Heavy Tanks"]         = 3600,
+    ["Super Heavy Tanks"]         = 4600,
     ["Mobile Outpost"]            = 500,
     ["Horses"]                    = 60,
     ["Small Vehicle"]             = 300,
@@ -414,9 +414,9 @@ end
 ENTITY_RESPAWN_TIMERS = {
     ["Ammo"] = 120,
     ["Ammo Box"] = 180,
-    ["Machine Gun"] = 300,
-    ["Artillery"] = 300,
-    ["Anti-Tank Gun"] = 300,
+    ["Machine Gun"] = 360,
+    ["Artillery"] = 360,
+    ["Anti-Tank Gun"] = 360,
     ["Medic Box"] = 120,
     ["Radio"] = 120,
     ["Turret"] = 120
@@ -459,6 +459,8 @@ REVIVE_TIME = 5
 REVIVE_HEALTH = 100
 REVIVE_GASP_SOUNDS = { "player/pl_pain5.wav", "player/pl_pain6.wav", "player/pl_pain7.wav" }
 REVIVE_GASP_INTERVAL = 1
+REVIVE_QM= { Min = 35, Max = 70 }
+REVIVE_XP = 100
 LOOT_TIME = 2
 LOOT_QM = { Min = 25, Max = 75 }
 
