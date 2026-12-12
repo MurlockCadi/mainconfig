@@ -1426,7 +1426,7 @@ CW_SIGHTS = {
 }
 
 -- Blocked attachments
-BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish" }
+BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish",  "am_slugroundsm37", "am_flechettem37", "am_atow_riot", "am_slugrounds", "am_flechetterounds" }
 
 -- Attachment stats
 ATTACHMENT_STATS = {
