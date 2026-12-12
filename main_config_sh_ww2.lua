@@ -884,8 +884,16 @@ ROLES = {
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner"},
                 Prefix = "MG"
             },
-            
             {
+                Name = "Pathfinder",
+                Default = false,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"paradrop_murlock"},
+                Prefix = "PF",
+		        Max = 4
+            },
+			{
                 Name = "Engineer",
                 Core = true,
                 Max = 15,
@@ -893,7 +901,8 @@ ROLES = {
                 Weapons = {},
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner", "weapon_lvsmines", "rope_tool"},
                 Prefix = "ENG"
-            },
+            
+			},
             {
                 Name = "Anti-Tank",
                 Core = true,
@@ -1170,6 +1179,15 @@ ROLES = {
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner", "weapon_lvsmines", "rope_tool"},
                 Prefix = "ENG"
             },
+			{
+			    Name = "Pathfinder",
+                Default = false,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"paradrop_murlock"},
+                Prefix = "PF",
+				Max= 4,
+			},
             {
                 Name = "Anti-Tank",
                 Core = true,
@@ -1222,7 +1240,9 @@ DIVISION_HISTORY_DAYS = 183
 CERTIFICATIONS = {
     ["Logistics"] = { Weapons = { "ent_spawner", "weapon_lvsrepair", "rope_tool" }, Entitys = {} },
 }
-
+{
+    ["Military Police"] = { Weapons = { "ent_spawner", "weapon_cuff_fge"}, Entitys = {} },
+}
 -- Vehicle assignments
 VEHICLE_CERT_VEHICLES = {}
 
