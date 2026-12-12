@@ -1374,11 +1374,7 @@ DIVISION_HISTORY_DAYS = 183
 -- Certifications
 CERTIFICATIONS = {
     ["Logistics"] = { Weapons = { "ent_spawner", "weapon_lvsrepair", "rope_tool" }, Entitys = {} },
-}
-{
     ["Military Police"] = { Weapons = { "ent_spawner", "weapon_cuff_fge"}, Entitys = {} },
-}
-{
     ["Radio Artillery"] = { Weapons = { "m9k_ww2artillery"}, Entitys = {} },
 }
 -- Vehicle assignments
