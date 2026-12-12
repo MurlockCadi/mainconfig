@@ -293,7 +293,7 @@ VEHICLE_SPAWNER = {
         { name = "Crusader", entityname = "lvs_wheeldrive_crusader", type = "1 Light Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank. Fast and lightly armoured.", certs = { "Tanker" } },
         { name = "Cromwell", entityname = "lvs_wheeldrive_cromwell", type = "1 Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank with a 75mm gun. The fastest tank of its day.", certs = { "Tanker" } },
         { name = "Churchill", entityname = "lvs_wheeldrive_churchill", type = "1 Heavy Tanks", roles = { "DIVISION_50TH" }, description = "British infantry tank. Very slow, very thick armour.", certs = { "Tanker" } },
-
+		{ name = "M3A1 Stuard", entityname = "m3a1s", type = "1 Light Tanks", description = "American light tank. Fast and lightly armoured.", certs = { "Tanker" } },
         { name = "Mobile Outpost", entityname = "lvs_wheeldrive_m3solo", type = "Mobile Outpost", MobileOutpost = true, outpostOffset = Vector(-125, 0, 34), outpostAngle = Angle(0, 180, 0), description = "Half-track carrying a Mobile Outpost. Soldiers deploy onto it from the Respawn Radio while it has supply.", certs = { "Engineer", "Logistics", "Tanker" } },
     },
 
