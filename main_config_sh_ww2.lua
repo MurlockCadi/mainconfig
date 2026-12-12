@@ -99,18 +99,24 @@ VEHICLE_LIMITS = {
     { players = 10, Armour = 5, Transport = 5 },
     { players = 0,  Armour = 6, Transport = 5 },
 }
-VEHICLE_LIMIT_ARMOUR = { "Light Tanks", "Light Medium Tanks", "Medium Tanks", "Heavy Tanks", "Super Heavy Tanks", "Tank Destroyers", "Armed Mechanized Vehicles" }
+VEHICLE_LIMIT_ARMOUR = { "1 Light Tanks", "1 Light Medium Tanks", "1 Medium Tanks", "1 Heavy Tanks", "1 Super Heavy Tanks", "1 Tank Destroyers", "1 Armed Mechanized Vehicles", "2 Light Tanks", "2 Light Medium Tanks", "2 Medium Tanks", "2 Heavy Tanks", "Maus", "2 Tank Destroyers", "2 Armed Mechanized Vehicles" }
 
 VEHICLE_ENEMY_MINIMUM = {
-    ["Super Heavy Tanks"]  = 15,
-    ["Heavy Tanks"]        = 15,
-    ["Medium Tanks"]       = 10,
-    ["Light Medium Tanks"] = 10,
-    ["Light Tanks"]        = 10,
-    ["Tank Destroyers"]    = 10,
+    ["1 Super Heavy Tanks"]  = 15,
+    ["1 Heavy Tanks"]        = 15,
+    ["1 Medium Tanks"]       = 10,
+    ["1 Light Medium Tanks"] = 10,
+    ["1 Light Tanks"]        = 10,
+    ["1 Tank Destroyers"]    = 10,
+	["Maus"]  = 18,
+    ["2 Heavy Tanks"]        = 15,
+    ["2 Medium Tanks"]       = 10,
+    ["2 Light Medium Tanks"] = 10,
+    ["2 Light Tanks"]        = 10,
+    ["2 Tank Destroyers"]    = 10,
 }
 
-TANK_CREW = { Enabled = true, Types = { "Light Tanks", "Light Medium Tanks", "Medium Tanks", "Heavy Tanks", "Super Heavy Tanks", "Tank Destroyers" } }
+TANK_CREW = { Enabled = true, Types = { "1 Light Tanks", "1 Light Medium Tanks", "1 Medium Tanks", "1 Heavy Tanks", "1 Super Heavy Tanks", "1 Tank Destroyers", "2 Light Tanks", "2 Light Medium Tanks", "2 Medium Tanks", "2 Heavy Tanks", "Maus", "2 Tank Destroyers", "2 Armed Mechanized Vehicles" } }
 
 VEHICLE_WRECK_TIME = 120
 
@@ -120,8 +126,10 @@ SALVAGE = {
     Range = 200, -- units
     QM = 100,
     Supply = {
-        ["Super Heavy Tanks"] = 300, ["Heavy Tanks"] = 150, ["Medium Tanks"] = 100, ["Light Medium Tanks"] = 80,
-        ["Tank Destroyers"] = 80, ["Light Tanks"] = 60, ["Armed Mechanized Vehicles"] = 50, ["Mechanized Vehicles"] = 40,
+        ["1 Super Heavy Tanks"] = 300, ["1 Heavy Tanks"] = 150, ["1 Medium Tanks"] = 100, ["1 Light Medium Tanks"] = 80,
+        ["1 Tank Destroyers"] = 80, ["1 Light Tanks"] = 60, ["1 Armed Mechanized Vehicles"] = 50, ["Mechanized Vehicles"] = 40,
+		["Maus"] = 400, ["2 Heavy Tanks"] = 150, ["2 Medium Tanks"] = 100, ["2 Light Medium Tanks"] = 80,
+        ["2 Tank Destroyers"] = 80, ["2 Light Tanks"] = 60, ["2 Armed Mechanized Vehicles"] = 50,
         ["Mobile Outpost"] = 40, Default = 20,
     },
 }
@@ -135,13 +143,26 @@ RESPAWN_TIMERS_IMPERIUMRP = {
     ["Motorcycles"]               = 60,
     ["Trucks"]                    = 60,
     ["Mechanized Vehicles"]       = 250,
-    ["Armed Mechanized Vehicles"] = 360,
-    ["Light Tanks"]               = 500,
-    ["Light Medium Tanks"]        = 750,
-    ["Tank Destroyers"]           = 800,
-    ["Medium Tanks"]              = 950,
-    ["Heavy Tanks"]               = 1900,
-    ["Super Heavy Tanks"]         = 4600,
+    ["1 Armed Mechanized Vehicles"] = 360,
+    ["1 Light Tanks"]               = 500,
+    ["1 Light Medium Tanks"]        = 650,
+    ["1 Tank Destroyers"]           = 800,
+    ["1 Medium Tanks"]              = 850,
+    ["1 Heavy Tanks"]               = 1900,
+    ["1 Super Heavy Tanks"]         = 3600,
+    ["Mobile Outpost"]            = 500,
+    ["Horses"]                    = 60,
+    ["Small Vehicle"]             = 300,
+    ["Heavy Emplacement"]         = 180,
+    ["Light Vehicle"]             = 600,
+    ["Heavy Vehicle"]             = 900,
+	["2 Armed Mechanized Vehicles"] = 360,
+    ["2 Light Tanks"]               = 500,
+    ["2 Light Medium Tanks"]        = 750,
+    ["2 Tank Destroyers"]           = 800,
+    ["2 Medium Tanks"]              = 850,
+    ["2 Heavy Tanks"]               = 1900,
+    ["Maus"]         = 4600,
     ["Mobile Outpost"]            = 500,
     ["Horses"]                    = 60,
     ["Small Vehicle"]             = 300,
@@ -155,37 +176,58 @@ FIXED_VEHICLE_COOLDOWNS = { ["Super Heavy Tanks"] = true }
 VEHICLE_DAMAGE = {
     Rocket = 1500,
     Hits = {
-        ["Super Heavy Tanks"]         = 8,
-        ["Heavy Tanks"]               = 6,
-        ["Medium Tanks"]              = 5,
-        ["Light Medium Tanks"]        = 4,
-        ["Tank Destroyers"]           = 4,
-        ["Light Tanks"]               = 3,
-        ["Armed Mechanized Vehicles"] = 2,
+        ["1 Super Heavy Tanks"]         = 8,
+        ["1 Heavy Tanks"]               = 7,
+        ["1 Medium Tanks"]              = 6,
+        ["1 Light Medium Tanks"]        = 4,
+        ["1 Tank Destroyers"]           = 5,
+        ["1 Light Tanks"]               = 3,
+        ["1 Armed Mechanized Vehicles"] = 2,
         ["Mechanized Vehicles"]       = 2,
         ["Mobile Outpost"]            = 2,
         ["Trucks"]                    = 1,
         ["Small Vehicles"]            = 1,
         ["Motorcycles"]               = 1,
+		["Maus"]         = 8,
+        ["2 Heavy Tanks"]               = 6,
+        ["2 Medium Tanks"]              = 6,
+        ["2 Light Medium Tanks"]        = 4,
+        ["2 Tank Destroyers"]           = 5,
+        ["2 Light Tanks"]               = 3,
+        ["2 Armed Mechanized Vehicles"] = 2,
     },
     Guns = {
         MinDamage = 1000,
-        ["Super Heavy Tanks"]         = 3,
-        ["Heavy Tanks"]               = 2.6,
-        ["Tank Destroyers"]           = 2.6,
-        ["Medium Tanks"]              = 1.8,
-        ["Light Medium Tanks"]        = 1.4,
-        ["Armed Mechanized Vehicles"] = 1.4,
-        ["Light Tanks"]               = 1.1,
+        ["1 Super Heavy Tanks"]         = 3,
+        ["1 Heavy Tanks"]               = 2.6,
+        ["1 Tank Destroyers"]           = 3,
+        ["1 Medium Tanks"]              = 1.8,
+        ["1 Light Medium Tanks"]        = 1.5,
+        ["1 Armed Mechanized Vehicles"] = 1.4,
+        ["1 Light Tanks"]               = 1.2,
+		["Maus"]                        = 2.7,
+        ["2 Heavy Tanks"]               = 2.6,
+        ["2 Tank Destroyers"]           = 3,
+        ["2 Medium Tanks"]              = 1.8,
+        ["2 Light Medium Tanks"]        = 1.4,
+        ["2 Armed Mechanized Vehicles"] = 1.4,
+        ["2 Light Tanks"]               = 1.2,
     },
     RocketHits = {
-        ["Super Heavy Tanks"]         = 8,
-        ["Heavy Tanks"]               = 6,
-        ["Medium Tanks"]              = 5,
-        ["Light Medium Tanks"]        = 4,
-        ["Tank Destroyers"]           = 4,
-        ["Light Tanks"]               = 3,
-        ["Armed Mechanized Vehicles"] = 2,
+        ["1 Super Heavy Tanks"]         = 8,
+        ["1 Heavy Tanks"]               = 6,
+        ["1 Medium Tanks"]              = 5,
+        ["1 Light Medium Tanks"]        = 4,
+        ["1 Tank Destroyers"]           = 4,
+        ["1 Light Tanks"]               = 3,
+        ["1 Armed Mechanized Vehicles"] = 2,
+		["Maus"]                        = 7,
+        ["2 Heavy Tanks"]               = 6,
+        ["2 Medium Tanks"]              = 5,
+        ["2 Light Medium Tanks"]        = 4,
+        ["2 Tank Destroyers"]           = 4,
+        ["2 Light Tanks"]               = 3,
+        ["2 Armed Mechanized Vehicles"] = 2,
         ["Mechanized Vehicles"]       = 2,
         ["Mobile Outpost"]            = 2,
         ["Trucks"]                    = 1,
@@ -193,11 +235,17 @@ VEHICLE_DAMAGE = {
         ["Motorcycles"]               = 1,
     },
     HE = {
-        ["Super Heavy Tanks"]         = 0.75,
-        ["Heavy Tanks"]               = 0.65,
-        ["Tank Destroyers"]           = 0.5,
-        ["Medium Tanks"]              = 0.6,
-        ["Armed Mechanized Vehicles"] = 0.6,
+        ["1 Super Heavy Tanks"]         = 0.75,
+        ["1 Heavy Tanks"]               = 0.65,
+        ["1 Tank Destroyers"]           = 0.6,
+        ["1 Medium Tanks"]              = 0.6,
+        ["1 Armed Mechanized Vehicles"] = 0.6,
+	    ["Light Medium Tanks"]          = 0,4,
+		["Maus"]                        = 0.7,
+        ["2 Heavy Tanks"]               = 0.65,
+        ["2 Tank Destroyers"]           = 0.6,
+        ["2 Medium Tanks"]              = 0.6,
+        ["2 Armed Mechanized Vehicles"] = 0.6,
     },
     Fire = 2,
 }
@@ -232,20 +280,20 @@ VEHICLE_SPAWNER = {
         { name = "GMC CCKW", entityname = "lvs_wheeldrive_gmc", type = "Trucks", description = "The deuce and a half. A 6x6 transport and the backbone of Allied logistics.", certs = { "Logistics" } },
         { name = "Universal Carrier", entityname = "lvs_wheeldrive_uc_bren", type = "Mechanized Vehicles", roles = { "DIVISION_50TH" }, description = "Light tracked carrier with a Bren gun. Quick across rough ground.", certs = { "Logistics", "Tanker" } },
         { name = "M3 Half-track", entityname = "lvs_wheeldrive_m3base", type = "Mechanized Vehicles", description = "Armoured personnel carrier for a whole squad, with a .50 cal on top.", certs = { "Tanker" } },
-        { name = "M5 Half-track", entityname = "lvs_wheeldrive_dodhalftrack_us", type = "Armed Mechanized Vehicles", description = "Half-track with a turret-mounted machine gun.", certs = { "Tanker" } },
-        { name = "M3 GMC", entityname = "lvs_wheeldrive_m3gmc", type = "Armed Mechanized Vehicles", description = "Half-track carrying a 75mm gun. Hits hard, but the crew is in the open.", enemyMinimum = 10, certs = { "Tanker", "Anti-Tank" } },
-        { name = "M8 Greyhound", entityname = "lvs_wheeldrive_greyhound", type = "Armed Mechanized Vehicles", description = "Scout and infantry support vehicle with a 37mm gun.", certs = { "Tanker" } },
-        { name = "M10 Wolverine", entityname = "lvs_wheeldrive_m10", type = "Tank Destroyers", description = "Open-topped tank destroyer with a 3-inch gun.", certs = { "Tanker", "Anti-Tank" } },
-        { name = "M36 Jackson", entityname = "lvs_wheeldrive_m36", type = "Tank Destroyers", description = "Tank destroyer with a 90mm gun that can take on the heaviest German armour.", certs = { "Tanker", "Anti-Tank" } },
-        { name = "M4A1 Sherman", entityname = "lvs_wheeldrive_m4sherman", type = "Medium Tanks", description = "The versatile medium tank. Rounded hull and a 75mm gun.", certs = { "Tanker" } },
-        { name = "M4A3E8 Sherman", entityname = "lvs_wheeldrive_m4a3e8", type = "Medium Tanks", description = "The Easy Eight. Improved suspension and a 76mm gun.", certs = { "Tanker" } },
-        { name = "Sherman Firefly", entityname = "lvs_wheeldrive_sherman_firefly", type = "Medium Tanks", roles = { "DIVISION_50TH" }, description = "British Sherman with the 17-pounder, the best Allied tank gun of the war.", certs = { "Tanker" } },
-        { name = "M4A3E2 Jumbo", entityname = "lvs_wheeldrive_jumbo", type = "Heavy Tanks", description = "Heavily armoured assault Sherman. Slow and tough, with a 76mm gun.", certs = { "Tanker" } },
-        { name = "M26 Pershing", entityname = "lvs_wheeldrive_pershing", type = "Heavy Tanks", description = "Heavy tank with a 90mm gun, a match for the Tiger.", certs = { "Tanker" } },
-        { name = "Crusader", entityname = "lvs_wheeldrive_crusader", type = "Light Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank. Fast and lightly armoured.", certs = { "Tanker" } },
-        { name = "Cromwell", entityname = "lvs_wheeldrive_cromwell", type = "Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank with a 75mm gun. The fastest tank of its day.", certs = { "Tanker" } },
-        { name = "Churchill", entityname = "lvs_wheeldrive_churchill", type = "Heavy Tanks", roles = { "DIVISION_50TH" }, description = "British infantry tank. Very slow, very thick armour.", certs = { "Tanker" } },
-
+        { name = "M5 Half-track", entityname = "lvs_wheeldrive_dodhalftrack_us", type = "1 Armed Mechanized Vehicles", description = "Half-track with a turret-mounted machine gun.", certs = { "Tanker" } },
+        { name = "M3 GMC", entityname = "lvs_wheeldrive_m3gmc", type = "1 Armed Mechanized Vehicles", description = "Half-track carrying a 75mm gun. Hits hard, but the crew is in the open.", enemyMinimum = 10, certs = { "Tanker", "Anti-Tank" } },
+        { name = "M8 Greyhound", entityname = "lvs_wheeldrive_greyhound", type = "1 Armed Mechanized Vehicles", description = "Scout and infantry support vehicle with a 37mm gun.", certs = { "Tanker" } },
+        { name = "M10 Wolverine", entityname = "lvs_wheeldrive_m10", type = "1 Tank Destroyers", description = "Open-topped tank destroyer with a 3-inch gun.", certs = { "Tanker", "Anti-Tank" } },
+        { name = "M36 Jackson", entityname = "lvs_wheeldrive_m36", type = "1 Tank Destroyers", description = "Tank destroyer with a 90mm gun that can take on the heaviest German armour.", certs = { "Tanker", "Anti-Tank" } },
+        { name = "M4A1 Sherman", entityname = "lvs_wheeldrive_m4sherman", type = "1 Medium Tanks", description = "The versatile medium tank. Rounded hull and a 75mm gun.", certs = { "Tanker" } },
+        { name = "M4A3E8 Sherman", entityname = "lvs_wheeldrive_m4a3e8", type = "1 Medium Tanks", description = "The Easy Eight. Improved suspension and a 76mm gun.", certs = { "Tanker" } },
+        { name = "Sherman Firefly", entityname = "lvs_wheeldrive_sherman_firefly", type = "1 Medium Tanks", roles = { "DIVISION_50TH" }, description = "British Sherman with the 17-pounder, the best Allied tank gun of the war.", certs = { "Tanker" } },
+        { name = "M4A3E2 Jumbo", entityname = "lvs_wheeldrive_jumbo", type = "1 Heavy Tanks", description = "Heavily armoured assault Sherman. Slow and tough, with a 76mm gun.", certs = { "Tanker" } },
+        { name = "M26 Pershing", entityname = "lvs_wheeldrive_pershing", type = "1 Heavy Tanks", description = "Heavy tank with a 90mm gun, a match for the Tiger.", certs = { "Tanker" } },
+        { name = "Crusader", entityname = "lvs_wheeldrive_crusader", type = "1 Light Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank. Fast and lightly armoured.", certs = { "Tanker" } },
+        { name = "Cromwell", entityname = "lvs_wheeldrive_cromwell", type = "1 Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank with a 75mm gun. The fastest tank of its day.", certs = { "Tanker" } },
+        { name = "Churchill", entityname = "lvs_wheeldrive_churchill", type = "1 Heavy Tanks", roles = { "DIVISION_50TH" }, description = "British infantry tank. Very slow, very thick armour.", certs = { "Tanker" } },
+		{ name = "M3A1 Stuard", entityname = "m3a1s", type = "1 Light Tanks", description = "American light tank. Fast and lightly armoured.", certs = { "Tanker" } },
         { name = "Mobile Outpost", entityname = "lvs_wheeldrive_m3solo", type = "Mobile Outpost", MobileOutpost = true, outpostOffset = Vector(-125, 0, 34), outpostAngle = Angle(0, 180, 0), description = "Half-track carrying a Mobile Outpost. Soldiers deploy onto it from the Respawn Radio while it has supply.", certs = { "Engineer", "Logistics", "Tanker" } },
     },
 
@@ -257,17 +305,17 @@ VEHICLE_SPAWNER = {
         { name = "Mercedes G4", entityname = "lvs_wheeldrive_generalcar", type = "Trucks", description = "Six-wheeled staff car. Six seats.", certs = { "Logistics" } },
         { name = "Sd.Kfz. 250", entityname = "lvs_wheeldrive_sdkfz250", type = "Mechanized Vehicles", description = "Light half-track for a section, with an MG34.", certs = { "Tanker" } },
         { name = "Sd.Kfz. 251", entityname = "lvs_wheeldrive_sdkfz251_infantry", type = "Mechanized Vehicles", description = "The armoured troop carrier. Room for a squad, with an MG on top.", certs = { "Tanker" } },
-        { name = "Sd.Kfz. 222", entityname = "lvs_wheeldrive_dodspaehwagen", type = "Armed Mechanized Vehicles", description = "Light armoured car with a 20mm cannon.", certs = { "Tanker" } },
-        { name = "Sd.Kfz. 251/22", entityname = "lvs_wheeldrive_sdkfz251_pak", type = "Armed Mechanized Vehicles", description = "Half-track carrying a Pak 40. Hits hard, but the crew is in the open.", enemyMinimum = 10, certs = { "Tanker", "Anti-Tank" } },
-        { name = "Sd.Kfz. 234 Puma", entityname = "lvs_wheeldrive_puma", type = "Armed Mechanized Vehicles", description = "Fast eight-wheeled armoured car with a 50mm gun.", certs = { "Tanker" } },
-        { name = "Panzer II C", entityname = "lvs_wheeldrive_pz2c", type = "Light Medium Tanks", description = "Light tank with a 20mm cannon.", certs = { "Tanker" } },
-        { name = "StuG IV", entityname = "lvs_wheeldrive_stug4", type = "Tank Destroyers", description = "Low assault gun with a long 75mm gun.", certs = { "Tanker", "Anti-Tank" } },
-        { name = "Jagdpanther", entityname = "lvs_wheeldrive_jagdpanther", type = "Tank Destroyers", description = "Panther chassis with a long 88mm gun. Deadly at range.", certs = { "Tanker", "Anti-Tank" } },
-        { name = "Panzer IV F2", entityname = "lvs_wheeldrive_pz4f2", type = "Medium Tanks", description = "The workhorse, with a long high-velocity 75mm gun.", certs = { "Tanker" } },
-        { name = "Panther G", entityname = "lvs_wheeldrive_panther", type = "Medium Tanks", description = "Sloped armour and a high-velocity 75mm gun.", certs = { "Tanker" } },
-        { name = "Tiger I", entityname = "lvs_wheeldrive_tiger", type = "Heavy Tanks", description = "The iconic heavy tank. Thick armour and a powerful 88mm gun.", certs = { "Tanker" } },
-        { name = "Tiger II", entityname = "lvs_wheeldrive_tiger2", type = "Heavy Tanks", description = "The King Tiger. The heaviest armour and the long 88mm gun.", certs = { "Tanker" } },
-        { name = "Maus", entityname = "lvs_wheeldrive_maus", type = "Super Heavy Tanks", description = "Super-heavy tank with a 128mm and a coaxial 75mm gun. Very slow, nearly impenetrable.", certs = { "Tanker" } },
+        { name = "Sd.Kfz. 222", entityname = "lvs_wheeldrive_dodspaehwagen", type = "2 Armed Mechanized Vehicles", description = "Light armoured car with a 20mm cannon.", certs = { "Tanker" } },
+        { name = "Sd.Kfz. 251/22", entityname = "lvs_wheeldrive_sdkfz251_pak", type = "2 Armed Mechanized Vehicles", description = "Half-track carrying a Pak 40. Hits hard, but the crew is in the open.", enemyMinimum = 10, certs = { "Tanker", "Anti-Tank" } },
+        { name = "Sd.Kfz. 234 Puma", entityname = "lvs_wheeldrive_puma", type = "2 Armed Mechanized Vehicles", description = "Fast eight-wheeled armoured car with a 50mm gun.", certs = { "Tanker" } },
+        { name = "Panzer II C", entityname = "lvs_wheeldrive_pz2c", type = "2 Light Medium Tanks", description = "Light tank with a 20mm cannon.", certs = { "Tanker" } },
+        { name = "StuG IV", entityname = "lvs_wheeldrive_stug4", type = "2 Tank Destroyers", description = "Low assault gun with a long 75mm gun.", certs = { "Tanker", "Anti-Tank" } },
+        { name = "Jagdpanther", entityname = "lvs_wheeldrive_jagdpanther", type = "2 Tank Destroyers", description = "Panther chassis with a long 88mm gun. Deadly at range.", certs = { "Tanker", "Anti-Tank" } },
+        { name = "Panzer IV F2", entityname = "lvs_wheeldrive_pz4f2", type = "2 Medium Tanks", description = "The workhorse, with a long high-velocity 75mm gun.", certs = { "Tanker" } },
+        { name = "Panther G", entityname = "lvs_wheeldrive_panther", type = "2 Medium Tanks", description = "Sloped armour and a high-velocity 75mm gun.", certs = { "Tanker" } },
+        { name = "Tiger I", entityname = "lvs_wheeldrive_tiger", type = "2 Heavy Tanks", description = "The iconic heavy tank. Thick armour and a powerful 88mm gun.", certs = { "Tanker" } },
+        { name = "Tiger II", entityname = "lvs_wheeldrive_tiger2", type = "2 Heavy Tanks", description = "The King Tiger. The heaviest armour and the long 88mm gun.", certs = { "Tanker" } },
+        { name = "Maus", entityname = "lvs_wheeldrive_maus", type = "Maus", description = "Super-heavy tank with a 128mm and a coaxial 75mm gun. Very slow, nearly impenetrable.", certs = { "Tanker" } },
 
         { name = "Mobile Outpost", entityname = "lvs_wheeldrive_sdkfz250", type = "Mobile Outpost", MobileOutpost = true, outpostOffset = Vector(-98, 0, 32), outpostAngle = Angle(0, 180, 0), description = "Light half-track (Sd.Kfz. 250) carrying a Mobile Outpost. Soldiers deploy onto it from the Respawn Radio while it has supply.", certs = { "Engineer", "Logistics", "Tanker" } },
     }
@@ -709,7 +757,7 @@ US_TANKER_MODELS = {"models/hts/comradebear/pm0v3/player/usarmy/armored/en/m41ta
 AIRBORNE_MODELS = {"models/ibz/us_army/airborn/us_para_01.mdl","models/ibz/us_army/airborn/us_para_02.mdl","models/ibz/us_army/airborn/us_para_03.mdl","models/ibz/us_army/airborn/us_para_04.mdl","models/ibz/us_army/airborn/us_para_05.mdl","models/ibz/us_army/airborn/us_para_06.mdl"}
 
 --Commonwealth Division
-BRITISH_MODELS = {"models/ingomar/commonwelth/british/en/p37_01.mdl","models/ingomar/commonwelth/british/en/p37_02.mdl","models/ingomar/commonwelth/british/en/p37_03.mdl","models/player/player_british_01.mdl","models/player/player_british_02.mdl","models/player/player_british_03.mdl","models/player/player_british_04.mdl","models/player/player_british_05.mdl","models/player/player_british_06.mdl","models/player/player_british_07.mdl","models/player/player_british_08.mdl"}
+BRITISH_MODELS = {"models/ingomar/commonwelth/british/en/p37_01.mdl","models/ingomar/commonwelth/british/en/p37_02.mdl","models/ingomar/commonwelth/british/en/p37_03.mdl","models/player/player_british_01.mdl","models/player/player_british_02.mdl","models/player/player_british_03.mdl","models/player/player_british_04.mdl","models/player/player_british_05.mdl","models/player/player_british_06.mdl","models/player/player_british_07.mdl","models/player/player_british_08.mdl, models/player/player_canadian_01.mdl"}
 
 --Wehrmacht Division
 DE_ENLISTED_MODELS = {"models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_01.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_02.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_03.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_04.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_05.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40_s1_06.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m40greatcoat_w1_01.mdl","models/hts/comradebear/pm0v3/player/heer/infantry/en/m42smock_s1_01.mdl"}
@@ -721,7 +769,9 @@ DE_TANKER_MODELS = {"models/hts/comradebear/pm0v3/player/heer/panzer/en/panzerwr
 --Fallschirmjäger Division
 FJ_MODELS = {"models/ibz/luftwaffe/airborn/ger_para_06.mdl","models/ibz/luftwaffe/airborn/ger_para_06_a.mdl"}
 FJ_CO_MODELS = {"models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male01.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male02.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male03.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male04.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male05.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male06.mdl","models/ibz/luftwaffe/airborn/ger_para_06.mdl","models/ibz/luftwaffe/airborn/ger_para_06_a.mdl"}
-
+--Ostlegion Division
+OST_MODELS = { "models/don_kos/collaborationists/kosaken/all/kosak-schutze.mdl"}
+OST_CO_MODELS= { "models/don_kos/collaborationists/kosaken/all/kosak-offizier.mdl"}
 -- Officer uniforms
 OFFICER_MODELS = {
     US_CO_MODELS,
@@ -884,8 +934,16 @@ ROLES = {
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner"},
                 Prefix = "MG"
             },
-            
             {
+                Name = "Pathfinder",
+                Default = false,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"paradrop_murlock"},
+                Prefix = "PF",
+		        Max = 4
+            },
+			{
                 Name = "Engineer",
                 Core = true,
                 Max = 15,
@@ -893,7 +951,8 @@ ROLES = {
                 Weapons = {},
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner", "weapon_lvsmines", "rope_tool"},
                 Prefix = "ENG"
-            },
+            
+			},
             {
                 Name = "Anti-Tank",
                 Core = true,
@@ -1170,6 +1229,100 @@ ROLES = {
                 SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner", "weapon_lvsmines", "rope_tool"},
                 Prefix = "ENG"
             },
+			{
+			    Name = "Pathfinder",
+                Default = false,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"paradrop_murlock"},
+                Prefix = "PF",
+				Max= 4,
+			},
+            {
+                Name = "Anti-Tank",
+                Core = true,
+                Max = 5,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"doi_panzerschreck", "ent_spawner", "weapon_lvsmines"},
+                Prefix = "AT"
+            },
+            {
+                Name = "Sniper",
+                Core = true,
+                Max = 4,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {},
+                Attachments = SNIPER_SCOPES,
+                Prefix = "SN"
+            }
+        }
+    },
+DIVISION_OST = {
+        NiceName = "OstLegion",
+        Prefix = "OST",
+        Color = Color(137, 0, 255, 255),
+        Description = "Volunteers from Eastern countries coming forth to fight for the Axis.",
+        Default = true,
+        Order = 4,
+        Team = "axis",
+        Ranks = {
+            {ID = 1, Name = "Rekrut", Rank_Prefix = "REK", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 2, Name = "Grenadier", Rank_Prefix = "GRN", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 3, Name = "Obergrenadier", Rank_Prefix = "OGRN", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 4, Name = "Gefreiter", Rank_Prefix = "GFR", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 5, Name = "Obergefreiter", Rank_Prefix = "OGFR", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 6, Name = "Unteroffizier", Rank_Prefix = "UFFZ", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 7, Name = "Unterfeldwebel", Rank_Prefix = "UFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 8, Name = "Feldwebel", Rank_Prefix = "FW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 9, Name = "Oberfeldwebel", Rank_Prefix = "OFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 10, Name = "Stabsfeldwebel", Rank_Prefix = "STFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 11, Name = "Leutnant", Rank_Prefix = "LT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 12, Name = "Oberleutnant", Rank_Prefix = "OLT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 13, Name = "Hauptmann", Rank_Prefix = "HPT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 14, Name = "Major", Rank_Prefix = "MAJ", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 15, Name = "Oberstleutnant", Rank_Prefix = "OBTLT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 16, Name = "Oberst", Rank_Prefix = "OBT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}}
+        },
+        Classes = {
+            {
+                Name = "Rifleman",
+                Default = true,
+                Core = true,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"ent_spawner"},
+                Prefix = ""
+            },
+            {
+                Name = "Medic",
+                Core = true,
+                Medic = true,
+                Max = 15,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"fas2_ifak", "ent_spawner", "rope_tool"},
+                Prefix = "MD"
+            },
+            {
+                Name = "Machine Gunner",
+                Core = true,
+                Max = 15,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner"},
+                Prefix = "MG"
+            },
+            {
+                Name = "Engineer",
+                Core = true,
+                Max = 15,
+                Models = {},
+                Weapons = {},
+                SpawnWeapons = {"weapon_murlock_engineering_builder", "ent_spawner", "weapon_lvsmines", "rope_tool"},
+                Prefix = "ENG"
+            },
             {
                 Name = "Anti-Tank",
                 Core = true,
@@ -1222,7 +1375,9 @@ DIVISION_HISTORY_DAYS = 183
 CERTIFICATIONS = {
     ["Logistics"] = { Weapons = { "ent_spawner", "weapon_lvsrepair", "rope_tool" }, Entitys = {} },
 }
-
+{
+    ["Military Police"] = { Weapons = { "ent_spawner", "weapon_cuff_fge"}, Entitys = {} },
+}
 -- Vehicle assignments
 VEHICLE_CERT_VEHICLES = {}
 
@@ -1257,7 +1412,7 @@ WEAPON_HANDLING = {
 -- Flamethrowers
 FLAMETHROWERS = {
     Classes = { "weapon_m2_flamethrower", "weapon_flammenwerfer_35" },
-    Fireproof = { "Light Tanks", "Light Medium Tanks", "Medium Tanks", "Heavy Tanks", "Super Heavy Tanks", "Tank Destroyers" },
+    Fireproof = {"1 Super Heavy Tanks", "1 Heavy Tanks", "1 Medium Tanks", "1 Light Medium Tanks", "1 Tank Destroyers", "1 Light Tanks", "1 Armed Mechanized Vehicles", "Maus", "2 Heavy Tanks", "2 Medium Tanks", "2 Light Medium Tanks", "2 Tank Destroyers", "2 Light Tanks", "2 Armed Mechanized Vehicles", "Mechanized Vehicles", "Mobile Outpost", "Trucks"},
 }
 
 -- Binoculars
@@ -1272,8 +1427,7 @@ CW_SIGHTS = {
 }
 
 -- Blocked attachments
-BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish",
-    "am_slugroundsm37", "am_flechettem37", "am_atow_riot", "am_slugrounds", "am_flechetterounds" }
+BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish" }
 
 -- Attachment stats
 ATTACHMENT_STATS = {
