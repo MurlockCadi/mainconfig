@@ -769,7 +769,9 @@ DE_TANKER_MODELS = {"models/hts/comradebear/pm0v3/player/heer/panzer/en/panzerwr
 --Fallschirmjäger Division
 FJ_MODELS = {"models/ibz/luftwaffe/airborn/ger_para_06.mdl","models/ibz/luftwaffe/airborn/ger_para_06_a.mdl"}
 FJ_CO_MODELS = {"models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male01.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male02.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male03.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male04.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male05.mdl","models/ww2rphts/playermodels/luftwaffe/luftwaffeofficer_co_male06.mdl","models/ibz/luftwaffe/airborn/ger_para_06.mdl","models/ibz/luftwaffe/airborn/ger_para_06_a.mdl"}
-
+--Ostlegion Division
+OST_MODELS = { "models/don_kos/collaborationists/kosaken/all/kosak-schutze.mdl"}
+OST_CO_MODELS= { "models/don_kos/collaborationists/kosaken/all/kosak-offizier.mdl"}
 -- Officer uniforms
 OFFICER_MODELS = {
     US_CO_MODELS,
@@ -1266,22 +1268,22 @@ DIVISION_OST = {
         Order = 4,
         Team = "axis",
         Ranks = {
-            {ID = 1, Name = "Rekrut", Rank_Prefix = "REK", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 2, Name = "Grenadier", Rank_Prefix = "GRN", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 3, Name = "Obergrenadier", Rank_Prefix = "OGRN", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 4, Name = "Gefreiter", Rank_Prefix = "GFR", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 5, Name = "Obergefreiter", Rank_Prefix = "OGFR", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 6, Name = "Unteroffizier", Rank_Prefix = "UFFZ", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 7, Name = "Unterfeldwebel", Rank_Prefix = "UFW", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 8, Name = "Feldwebel", Rank_Prefix = "FW", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 9, Name = "Oberfeldwebel", Rank_Prefix = "OFW", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 10, Name = "Stabsfeldwebel", Rank_Prefix = "STFW", ModelsAllowed = DE_ENLISTED_MODELS, WeaponsAllowed = {}},
-            {ID = 11, Name = "Leutnant", Rank_Prefix = "LT", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}},
-            {ID = 12, Name = "Oberleutnant", Rank_Prefix = "OLT", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}},
-            {ID = 13, Name = "Hauptmann", Rank_Prefix = "HPT", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}},
-            {ID = 14, Name = "Major", Rank_Prefix = "MAJ", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}},
-            {ID = 15, Name = "Oberstleutnant", Rank_Prefix = "OBTLT", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}},
-            {ID = 16, Name = "Oberst", Rank_Prefix = "OBT", ModelsAllowed = DE_CO_MODELS, WeaponsAllowed = {}}
+            {ID = 1, Name = "Rekrut", Rank_Prefix = "REK", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 2, Name = "Grenadier", Rank_Prefix = "GRN", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 3, Name = "Obergrenadier", Rank_Prefix = "OGRN", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 4, Name = "Gefreiter", Rank_Prefix = "GFR", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 5, Name = "Obergefreiter", Rank_Prefix = "OGFR", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 6, Name = "Unteroffizier", Rank_Prefix = "UFFZ", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 7, Name = "Unterfeldwebel", Rank_Prefix = "UFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 8, Name = "Feldwebel", Rank_Prefix = "FW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 9, Name = "Oberfeldwebel", Rank_Prefix = "OFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 10, Name = "Stabsfeldwebel", Rank_Prefix = "STFW", ModelsAllowed = OST_MODELS, WeaponsAllowed = {}},
+            {ID = 11, Name = "Leutnant", Rank_Prefix = "LT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 12, Name = "Oberleutnant", Rank_Prefix = "OLT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 13, Name = "Hauptmann", Rank_Prefix = "HPT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 14, Name = "Major", Rank_Prefix = "MAJ", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 15, Name = "Oberstleutnant", Rank_Prefix = "OBTLT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}},
+            {ID = 16, Name = "Oberst", Rank_Prefix = "OBT", ModelsAllowed = OST_CO_MODELS, WeaponsAllowed = {}}
         },
         Classes = {
             {
