@@ -316,7 +316,6 @@ VEHICLE_SPAWNER = {
         { name = "Tiger I", entityname = "lvs_wheeldrive_tiger", type = "2 Heavy Tanks", description = "The iconic heavy tank. Thick armour and a powerful 88mm gun.", certs = { "Tanker" } },
         { name = "Tiger II", entityname = "lvs_wheeldrive_tiger2", type = "2 Heavy Tanks", description = "The King Tiger. The heaviest armour and the long 88mm gun.", certs = { "Tanker" } },
         { name = "Maus", entityname = "lvs_wheeldrive_maus", type = "Maus", description = "Super-heavy tank with a 128mm and a coaxial 75mm gun. Very slow, nearly impenetrable.", certs = { "Tanker" } },
-
         { name = "Mobile Outpost", entityname = "lvs_wheeldrive_sdkfz250", type = "Mobile Outpost", MobileOutpost = true, outpostOffset = Vector(-98, 0, 32), outpostAngle = Angle(0, 180, 0), description = "Light half-track (Sd.Kfz. 250) carrying a Mobile Outpost. Soldiers deploy onto it from the Respawn Radio while it has supply.", certs = { "Engineer", "Logistics", "Tanker" } },
     }
 }
@@ -1054,7 +1053,7 @@ ROLES = {
                 Max = 5,
                 Models = {},
                 Weapons = {},
-                SpawnWeapons = {"doi_bazooka", "ent_spawner", "weapon_lvsmines"},
+                SpawnWeapons = {"Atr_boys", "ent_spawner", "weapon_lvsmines"},
                 Prefix = "AT"
             },
             {
@@ -1329,7 +1328,7 @@ DIVISION_OST = {
                 Max = 5,
                 Models = {},
                 Weapons = {},
-                SpawnWeapons = {"doi_panzerschreck", "ent_spawner", "weapon_lvsmines"},
+                SpawnWeapons = {"Pzb39", "ent_spawner", "weapon_lvsmines"},
                 Prefix = "AT"
             },
             {
@@ -1375,7 +1374,6 @@ DIVISION_HISTORY_DAYS = 183
 CERTIFICATIONS = {
     ["Logistics"] = { Weapons = { "ent_spawner", "weapon_lvsrepair", "rope_tool" }, Entitys = {} },
     ["Military Police"] = { Weapons = { "ent_spawner", "weapon_cuff_elastic"}, Entitys = {} },
-    ["Radio Artillery"] = { Weapons = { "m9k_ww2artillery_medium"}, Entitys = {} },
 }
 -- Vehicle assignments
 VEHICLE_CERT_VEHICLES = {}
@@ -1455,6 +1453,7 @@ LOADOUT_CATEGORIES = {
     { Name = "Binoculars", Slot = "misc" },
     { Name = "Grenades", Slot = "misc" },
     { Name = "Italian Weapons", Slot = "primary" },
+	{ Name = "Soviet Weapons", Slot = "primary" },
 }
 
 -- Loadout ranks
@@ -1496,7 +1495,9 @@ LOADOUT_WEAPONS = {
         Fact = "Winchester's Model 12 pump gun. The trench version, with a heat shield and bayonet lug, served with US military police, engineers and some infantry in Europe." },
     { Class = "doi_atow_ithaca37", Price = 5000, Category = "Shotguns", Side = "allies",
         Fact = "Ithaca's pump shotgun, bought by the US Army during the war for guard duty, military police and fighting at close quarters." },
-
+ { Class = "Sjogren_shotgun", Price = 5000, Category = "Shotguns", Side = "allies",
+        Fact = "The Sjögren Inertia Shotgun is a 12–16 gauge semi-automatic shotgun that was designed by the Swedish inventor Carl Axel Theodor Sjögren, initially manufactured by AB Svenska Vapen- och Ammunitionsfabriken in Sweden."},
+	
     { Class = "doi_atow_rossrifle", Price = 2400, Category = "Rifles", Side = "allies",
         Fact = "Canada's straight-pull rifle. It jammed in the mud of 1915 and was pulled from the front, but in 1940 Ross rifles were issued again to the British Home Guard and to Canadian units at home." },
     { Class = "turner", Price = 4000, Category = "Rifles", Side = "allies",
@@ -1515,7 +1516,8 @@ LOADOUT_WEAPONS = {
         Fact = "Melvin Johnson's recoil-operated light machine gun with a side-mounted magazine. The 1st Special Service Force, the 'Devil's Brigade', carried it in Italy and southern France." },
     { Class = "charlton", Price = 7000, Category = "Light machine guns", Side = "allies",
         Fact = "Philip Charlton's light machine gun, converted from old Lee-Metford and Lee-Enfield rifles when New Zealand could not get enough Brens in 1941. About 1,500 were made for home defence in New Zealand and Australia." },
-    -- Allies: secondary
+ 
+	-- Allies: secondary
     { Class = "doi_atow_m1911a1", Price = 0, Category = "Pistols", Side = "allies", Default = { "DIVISION_29TH", "DIVISION_101ST" },
         Fact = "The .45 pistol carried by American officers, NCOs, machine gunners, tank crews and paratroopers. It earned a reputation for stopping power that outlived the war." },
     { Class = "doi_atow_webley", Price = 0, Category = "Pistols", Side = "allies", Default = { "DIVISION_50TH" },
@@ -1549,6 +1551,9 @@ LOADOUT_WEAPONS = {
         Fact = "The Marine Corps fighting knife adopted in 1942, best known by its maker's Ka-Bar trademark. The Navy issued it as well." },
     { Class = "doi_atow_brassknuckles", Price = 600, Category = "Melee", Side = "both",
         Fact = "Brass knuckles were common in the trenches of the First World War, and the US Mark I trench knife of 1918 built a knuckle guard into its grip." },
+	 { Class = "Gred_artisweps_ww2_allied ", Price = 999999999, Category = "Binoculars", Side = "allies", FreeFor = { "Officer" },
+        Fact = "A Radio that is directly linked to outside fire support." },
+    
     -- Axis: primary
     { Class = "doi_atow_k98k", Price = 0, Category = "Rifles", Side = "axis", Default = true,
         Fact = "The Mauser Karabiner 98k, the German army's standard rifle for the whole war. Accurate and robust, and with a scope it armed the German snipers who held up the Allies in Normandy." },
@@ -1604,6 +1609,9 @@ LOADOUT_WEAPONS = {
         Fact = "The folding Klappspaten. The US Army thought so well of it that its M1943 entrenching tool copied the design." },
     { Class = "doi_atow_binocularsde", Price = 1000, Category = "Binoculars", Side = "axis", FreeFor = { "NCO" },
         Fact = "The Dienstglas 6x30, the standard German field glasses, issued to officers, NCOs and observers." },
+	{ Class = "Gred_artisweps_ww2_axis", Price = 999999999, Category = "Binoculars", Side = "axis", FreeFor = { "Officer" },
+        Fact = "A Radio that is directly linked to outside fire support." },
+    
 
     -- Grenades
     { Class = "ig_mk2", Price = 1500, Category = "Grenades", Side = "allies",
@@ -1618,38 +1626,28 @@ LOADOUT_WEAPONS = {
         Fact = "The Stielhandgranate 24, the 'potato masher'. Its wooden handle let it be thrown further than most grenades." },
 
     -- Italian Weapons
-    { Class = "cw_carcanom91", Price = 1200, Category = "Italian Weapons", Side = "axis",
+    { Class = "Carcano_1891", Price = 1200, Category = "Italian Weapons", Side = "axis",
         Fact = "The Fucile Modello 91, Italy's service rifle in both world wars. It fired a light 6.5mm round from a six-round clip, which dropped out of the bottom of the magazine once the last round was chambered." },
-    { Class = "cw_tromboncino", Price = 6000, Category = "Italian Weapons", Side = "axis", ExtraAmmo = { ["40MM"] = 2 },
-        Fact = "The 'little trombone': a 38.5mm grenade launcher fixed beside the barrel of the Moschetto 91 TS carbine and fired with a blank cartridge from the carbine's own bolt." },
-    { Class = "cw_vetterli", Price = 600, Category = "Italian Weapons", Side = "axis",
-        Fact = "Italy's black-powder rifle of 1870, given Giuseppe Vitali's four-round magazine in 1887. Long obsolete by 1940, but still issued to second-line and colonial troops." },
-    { Class = "cw_pavesim42", Price = 4000, Category = "Italian Weapons", Side = "axis",
-        Fact = "A semi-automatic rifle in 8mm Breda, one of the self-loading designs Italy trialled during the war. It never went into production." },
-    { Class = "cw_berettam38", Price = 5500, Category = "Italian Weapons", Side = "axis",
+    { Class = "Mab_38", Price = 5500, Category = "Italian Weapons", Side = "axis",
         Fact = "Tullio Marengoni's Moschetto Automatico Beretta, finely machined and fitted with two triggers: the front for single shots, the rear for automatic. After 1943 the Germans took it into service as well." },
-    { Class = "cw_berettam1", Price = 4500, Category = "Italian Weapons", Side = "axis",
-        Fact = "The Villar Perosa cut in half and given a wooden stock and trigger: a light carbine firing 9mm Glisenti from a magazine on top. One of the first submachine guns issued in numbers." },
-    { Class = "cw_1918_30", Price = 2400, Category = "Italian Weapons", Side = "axis",
-        Fact = "Beretta's 1930 rework of the M1918 carbine: semi-automatic only and fed from below, sold to police units at home and abroad." },
-    { Class = "cw_ovp1918", Price = 4500, Category = "Italian Weapons", Side = "axis",
-        Fact = "Officine di Villar Perosa's own carbine made from the twin-barrelled gun, cocked by pulling back a sleeve around the receiver. Many were still in Italian hands in 1940." },
-    { Class = "cw_villarperosa", Price = 8000, Category = "Italian Weapons", Side = "axis",
-        Fact = "The twin-barrelled 9mm gun of the First World War, firing more than a thousand rounds a minute from each barrel. Built for aircraft and the mountains, it was a light machine gun more than a personal weapon." },
-    { Class = "cw_bredamod30", Price = 8000, Category = "Italian Weapons", Side = "axis",
+       { Class = "Breda30", Price = 8000, Category = "Italian Weapons", Side = "axis",
         Fact = "Italy's standard light machine gun of the war, fed from a fixed 20-round magazine loaded with stripper clips. Its rounds had to be oiled to extract, and the dust of North Africa made it notorious." },
-    { Class = "cw_perinom", Price = 11000, Category = "Italian Weapons", Side = "axis", Requires = { "Machine Gunner" },
-        Fact = "Giuseppe Perino's water-cooled machine gun, fed from 25-round trays. The army kept it secret, then chose the Fiat-Revelli instead, so only a few were made." },
-    { Class = "cw_berettam1934", Price = 1200, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
+    { Class = "M1934", Price = 1200, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
         Fact = "The Italian army's standard pistol: a compact blowback in 9mm Corto with a seven-round magazine, and a favourite souvenir of Allied soldiers." },
-    { Class = "cw_glisenti", Price = 1000, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
+    { Class = "Glisenti", Price = 1000, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
         Fact = "Italy's First World War pistol. Its locking was too weak for the 9mm Parabellum, so it fired a weaker 9mm Glisenti round. Still issued in 1940." },
-    { Class = "cw_bodeom1889", Price = 800, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
-        Fact = "The 10.35mm service revolver of 1889; the enlisted men's version had a folding trigger and no trigger guard. It served through both world wars." },
-    { Class = "cw_srcm", Price = 1300, Category = "Italian Weapons", Slot = "misc", Side = "axis",
-        Fact = "The small red impact grenade the British called the 'Red Devil'. It went off on landing, and the duds were a danger to anyone who picked them up." },
-    { Class = "cw_srcmsmoke", Price = 900, Category = "Italian Weapons", Slot = "misc", Side = "axis",
-        Fact = "A smoke version of the SRCM Mod. 35, thrown to screen an advance or a withdrawal." },
+  
+--Soviet Weapons
+  { Class = "Zz_mg24", Price = 8000, Category = "Soviet Weapons", Side = "axis", Requires = { "Machine Gunner" },
+        Fact = "The Degtyaryov machine gun is a light machine gun chambered in the 7.62×54mmR cartridge. Making it lightweight and easly manouverable, becoming the favorite LMG for the soviet army." },
+    { Class = "Cw_ber_svt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis, allies",
+        Fact = "The SVT-40 is a semi-automatic battle rifle developed in the Soviet Union. Now captured and used by the Ostlegion." },
+    { Class = "Cw_ber_avt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis",
+        Fact = "The Automatic version of the SVT-40." },
+    { Class = "Cw_schmosin", Price = 1200, Category = "Soviet Weapons", Slot = "Primary", Side = "axis", Default = { "DIVISION_OST" },
+        Fact = "Developed from 1882 to 1891, it was used by the armed forces of the Russian Empire and is now in a vital rifle in the Red Army." },
+    { Class = "Weapon_nik_shpaginthegreat", Price = 7000, Category = "Soviet Weapons", Slot = "Primary", Side = "axis,
+        Fact = "The PPSh-41 is a selective-fire, open-bolt, blowback submachine gun that fires the 7.62×25mm Tokarev round. It was designed by Georgy Shpagin in the Soviet Union to be a cheaper and simplified alternative to the PPD-40.." },
 
     -- Flamethrowers
     { Class = "weapon_m2_flamethrower", Price = 0, Category = "Flamethrowers", Side = "allies", Requires = { "VIP" },
@@ -1673,8 +1671,9 @@ WEAPON_STATS = {
     doi_atow_bren = { Damage = 55, RPM = 550, Recoil = 1.7, MaxSpreadInc = 0.04, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     doi_atow_m1919a6 = { Damage = 55, RPM = 640, Recoil = 1.6, HorizontalRecoilMod = 1.2, Range = 80, Falloff = 0.2 },
     doi_atow_vickers = { Damage = 55, RPM = 550, Recoil = 1.2, AimSpread = 0.02, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
-    doi_atow_m1912 = { Damage = 17, Recoil = 3, Range = 15, Falloff = 0.8 },
-    doi_atow_ithaca37 = { Damage = 17, Recoil = 2.8, Range = 15, Falloff = 0.8 },
+    doi_atow_m1912 = { Damage = 17, Recoil = 3, Range = 25, Falloff = 0.8 },
+    doi_atow_ithaca37 = { Damage = 17, Recoil = 2.8, Range = 25, Falloff = 0.8 },
+	Sjogren_shotgun = { Damage = 19, Recoil = 2, Range = 25, Falloff = 0.8 },
     doi_atow_rossrifle = { Damage = 80, Recoil = 1.7, Range = 150, Falloff = 0.1 },
     turner = { Damage = 52, Recoil = 1.95, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
     t20 = { Damage = 45, Recoil = 1.4, AimSpread = 0.004, HorizontalRecoilMod = 0.9, Range = 60, Falloff = 0.25 },
@@ -1724,21 +1723,22 @@ WEAPON_STATS = {
     -- Anti-tank
     doi_bazooka = { ReloadSpeed = 1.4 },
     doi_panzerschreck = { ReloadSpeed = 1.4 },
-    -- Italian
-    cw_carcanom91 = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    cw_tromboncino = { Damage = 80, Recoil = 1.7, Range = 150, Falloff = 0.1 },
-    cw_vetterli = { Damage = 80, Recoil = 2.1, Range = 150, Falloff = 0.1 },
-    cw_pavesim42 = { Damage = 52, Recoil = 2, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
-    cw_berettam38 = { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    cw_berettam1 = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    cw_1918_30 = { Damage = 36, Recoil = 1.4, HorizontalRecoilMod = 0.85, Range = 50, Falloff = 0.25 },
-    cw_ovp1918 = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    cw_villarperosa = { Damage = 30, Recoil = 1.5, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    cw_bredamod30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    cw_perinom = { Damage = 55, Recoil = 2.05, AimSpread = 0.008, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
-    cw_berettam1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
-    cw_glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
-    cw_bodeom1889 = { Damage = 36, Recoil = 0.95, AimSpread = 0.0066, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
+    Pzb39 = { ReloadSpeed = 1.4, VehicleDamage = 500},
+	Atr_boys = { ReloadSpeed = 1.4, VehicleDamage = 500 },
+	-- Italian
+    Carcano_1891= { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
+    Mab_38= { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    Breda30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    M1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
+    Glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
+    
+	-- Soviet
+	Cw_schmosin = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
+    Weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
+    Zz_mg24 = { Damage = 55, Recoil = 2, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    Cw_ber_avt40 = { Damage = 40, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
+    Cw_ber_svt40 = { Damage = 50, Recoil = 1, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.3 },
+
 }
 
 -- Journals
