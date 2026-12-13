@@ -1414,7 +1414,7 @@ FLAMETHROWERS = {
 
 -- Binoculars
 BINOCULARS = {
-    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde" },
+    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde", "Gred_artisweps_ww2_allied", "Gred_artisweps_ww2_axis" },
     Range = 1000, -- metres
     MaxMarkers = 40,
 }
@@ -1495,7 +1495,7 @@ LOADOUT_WEAPONS = {
         Fact = "Winchester's Model 12 pump gun. The trench version, with a heat shield and bayonet lug, served with US military police, engineers and some infantry in Europe." },
     { Class = "doi_atow_ithaca37", Price = 5000, Category = "Shotguns", Side = "allies",
         Fact = "Ithaca's pump shotgun, bought by the US Army during the war for guard duty, military police and fighting at close quarters." },
- { Class = "Sjogren_shotgun", Price = 5000, Category = "Shotguns", Side = "allies",
+    { Class = "Sjogren_shotgun", Price = 5000, Category = "Shotguns", Side = "allies",
         Fact = "The Sjögren Inertia Shotgun is a 12–16 gauge semi-automatic shotgun that was designed by the Swedish inventor Carl Axel Theodor Sjögren, initially manufactured by AB Svenska Vapen- och Ammunitionsfabriken in Sweden."},
 	
     { Class = "doi_atow_rossrifle", Price = 2400, Category = "Rifles", Side = "allies",
