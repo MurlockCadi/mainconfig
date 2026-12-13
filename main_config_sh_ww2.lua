@@ -1646,7 +1646,7 @@ LOADOUT_WEAPONS = {
         Fact = "The Automatic version of the SVT-40." },
     { Class = "Cw_schmosin", Price = 1200, Category = "Soviet Weapons", Slot = "Primary", Side = "axis", Default = { "DIVISION_OST" },
         Fact = "Developed from 1882 to 1891, it was used by the armed forces of the Russian Empire and is now in a vital rifle in the Red Army." },
-    { Class = "Weapon_nik_shpaginthegreat", Price = 7000, Category = "Soviet Weapons", Slot = "Primary", Side = "axis,
+    { Class = "Weapon_nik_shpaginthegreat", Price = 7000, Category = "Soviet Weapons", Slot = "Primary", Side = "axis",
         Fact = "The PPSh-41 is a selective-fire, open-bolt, blowback submachine gun that fires the 7.62×25mm Tokarev round. It was designed by Georgy Shpagin in the Soviet Union to be a cheaper and simplified alternative to the PPD-40.." },
 
     -- Flamethrowers
