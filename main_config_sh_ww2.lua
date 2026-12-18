@@ -1551,7 +1551,7 @@ LOADOUT_WEAPONS = {
         Fact = "The Marine Corps fighting knife adopted in 1942, best known by its maker's Ka-Bar trademark. The Navy issued it as well." },
     { Class = "doi_atow_brassknuckles", Price = 600, Category = "Melee", Side = "both",
         Fact = "Brass knuckles were common in the trenches of the First World War, and the US Mark I trench knife of 1918 built a knuckle guard into its grip." },
-	 { Class = "Gred_artisweps_ww2_allied ", Price = 999999999, Category = "Binoculars", Side = "allies", FreeFor = { "Officer" },
+	 { Class = "gred_artisweps_ww2_allied ", Price = 999999999, Category = "Binoculars", Side = "allies", FreeFor = { "Officer" },
         Fact = "A Radio that is directly linked to outside fire support." },
     
     -- Axis: primary
@@ -1609,7 +1609,7 @@ LOADOUT_WEAPONS = {
         Fact = "The folding Klappspaten. The US Army thought so well of it that its M1943 entrenching tool copied the design." },
     { Class = "doi_atow_binocularsde", Price = 1000, Category = "Binoculars", Side = "axis", FreeFor = { "NCO" },
         Fact = "The Dienstglas 6x30, the standard German field glasses, issued to officers, NCOs and observers." },
-	{ Class = "Gred_artisweps_ww2_axis", Price = 999999999, Category = "Binoculars", Side = "axis", FreeFor = { "Officer" },
+	{ Class = "gred_artisweps_ww2_axis", Price = 999999999, Category = "Binoculars", Side = "axis", FreeFor = { "Officer" },
         Fact = "A Radio that is directly linked to outside fire support." },
     
 
@@ -1626,27 +1626,27 @@ LOADOUT_WEAPONS = {
         Fact = "The Stielhandgranate 24, the 'potato masher'. Its wooden handle let it be thrown further than most grenades." },
 
     -- Italian Weapons
-    { Class = "Carcano_1891", Price = 1200, Category = "Italian Weapons", Side = "axis",
+    { Class = "carcano_1891", Price = 1200, Category = "Italian Weapons", Side = "axis",
         Fact = "The Fucile Modello 91, Italy's service rifle in both world wars. It fired a light 6.5mm round from a six-round clip, which dropped out of the bottom of the magazine once the last round was chambered." },
-    { Class = "Mab_38", Price = 5500, Category = "Italian Weapons", Side = "axis",
+    { Class = "mab_38", Price = 5500, Category = "Italian Weapons", Side = "axis",
         Fact = "Tullio Marengoni's Moschetto Automatico Beretta, finely machined and fitted with two triggers: the front for single shots, the rear for automatic. After 1943 the Germans took it into service as well." },
-       { Class = "Breda30", Price = 8000, Category = "Italian Weapons", Side = "axis",
+       { Class = "breda30", Price = 8000, Category = "Italian Weapons", Side = "axis",
         Fact = "Italy's standard light machine gun of the war, fed from a fixed 20-round magazine loaded with stripper clips. Its rounds had to be oiled to extract, and the dust of North Africa made it notorious." },
-    { Class = "M1934", Price = 1200, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
+    { Class = "m1934", Price = 1200, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
         Fact = "The Italian army's standard pistol: a compact blowback in 9mm Corto with a seven-round magazine, and a favourite souvenir of Allied soldiers." },
-    { Class = "Glisenti", Price = 1000, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
+    { Class = "glisenti", Price = 1000, Category = "Italian Weapons", Slot = "secondary", Side = "axis",
         Fact = "Italy's First World War pistol. Its locking was too weak for the 9mm Parabellum, so it fired a weaker 9mm Glisenti round. Still issued in 1940." },
   
 --Soviet Weapons
-  { Class = "Zz_mg24", Price = 8000, Category = "Soviet Weapons", Side = "axis", Requires = { "Machine Gunner" },
+  { Class = "zz_mg24", Price = 8000, Category = "Soviet Weapons", Side = "axis", Requires = { "Machine Gunner" },
         Fact = "The Degtyaryov machine gun is a light machine gun chambered in the 7.62×54mmR cartridge. Making it lightweight and easly manouverable, becoming the favorite LMG for the soviet army." },
-    { Class = "Cw_ber_svt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis, allies",
+    { Class = "cw_ber_svt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis, allies",
         Fact = "The SVT-40 is a semi-automatic battle rifle developed in the Soviet Union. Now captured and used by the Ostlegion." },
-    { Class = "Cw_ber_avt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis",
+    { Class = "cw_ber_avt40 ", Price = 5500, Category = "Soviet Weapons", Side = "axis",
         Fact = "The Automatic version of the SVT-40." },
-    { Class = "Cw_schmosin", Price = 1200, Category = "Soviet Weapons", Slot = "Primary", Side = "axis", Default = { "DIVISION_OST" },
+    { Class = "cw_schmosin", Price = 1200, Category = "Soviet Weapons", Slot = "Primary", Side = "axis", Default = { "DIVISION_OST" },
         Fact = "Developed from 1882 to 1891, it was used by the armed forces of the Russian Empire and is now in a vital rifle in the Red Army." },
-    { Class = "Weapon_nik_shpaginthegreat", Price = 7000, Category = "Soviet Weapons", Slot = "Primary", Side = "axis",
+    { Class = "weapon_nik_shpaginthegreat", Price = 7000, Category = "Soviet Weapons", Slot = "Primary", Side = "axis",
         Fact = "The PPSh-41 is a selective-fire, open-bolt, blowback submachine gun that fires the 7.62×25mm Tokarev round. It was designed by Georgy Shpagin in the Soviet Union to be a cheaper and simplified alternative to the PPD-40.." },
 
     -- Flamethrowers
@@ -1723,21 +1723,21 @@ WEAPON_STATS = {
     -- Anti-tank
     doi_bazooka = { ReloadSpeed = 1.4 },
     doi_panzerschreck = { ReloadSpeed = 1.4 },
-    Pzb39 = { ReloadSpeed = 1.4, VehicleDamage = 500},
-	Atr_boys = { ReloadSpeed = 1.4, VehicleDamage = 500 },
+    pzb39 = { ReloadSpeed = 1.4, VehicleDamage = 1500},
+	atr_boys = { ReloadSpeed = 1.4, VehicleDamage = 1500 },
 	-- Italian
-    Carcano_1891= { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    Mab_38= { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    Breda30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    M1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
-    Glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
+    carcano_1891= { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
+    mab_38= { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    breda30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    m1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
+    glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
     
 	-- Soviet
-	Cw_schmosin = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    Weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
-    Zz_mg24 = { Damage = 55, Recoil = 2, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    Cw_ber_avt40 = { Damage = 40, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
-    Cw_ber_svt40 = { Damage = 50, Recoil = 1, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.3 },
+	cw_schmosin = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
+    weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
+    zz_mg24 = { Damage = 55, Recoil = 2, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    cw_ber_avt40 = { Damage = 40, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
+    cw_ber_svt40 = { Damage = 50, Recoil = 1, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.3 },
 
 }
 
