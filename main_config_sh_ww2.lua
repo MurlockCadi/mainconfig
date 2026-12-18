@@ -1495,7 +1495,7 @@ LOADOUT_WEAPONS = {
         Fact = "Winchester's Model 12 pump gun. The trench version, with a heat shield and bayonet lug, served with US military police, engineers and some infantry in Europe." },
     { Class = "doi_atow_ithaca37", Price = 5000, Category = "Shotguns", Side = "allies",
         Fact = "Ithaca's pump shotgun, bought by the US Army during the war for guard duty, military police and fighting at close quarters." },
-    { Class = "Sjogren_shotgun", Price = 5000, Category = "Shotguns", Side = "allies",
+    { Class = "sjogren_shotgun", Price = 5000, Category = "Shotguns", Side = "allies",
         Fact = "The Sjögren Inertia Shotgun is a 12–16 gauge semi-automatic shotgun that was designed by the Swedish inventor Carl Axel Theodor Sjögren, initially manufactured by AB Svenska Vapen- och Ammunitionsfabriken in Sweden."},
 	
     { Class = "doi_atow_rossrifle", Price = 2400, Category = "Rifles", Side = "allies",
@@ -1673,7 +1673,7 @@ WEAPON_STATS = {
     doi_atow_vickers = { Damage = 55, RPM = 550, Recoil = 1.2, AimSpread = 0.02, HorizontalRecoilMod = 1.3, Range = 80, Falloff = 0.2 },
     doi_atow_m1912 = { Damage = 17, Recoil = 3, Range = 25, Falloff = 0.8 },
     doi_atow_ithaca37 = { Damage = 17, Recoil = 2.8, Range = 25, Falloff = 0.8 },
-	Sjogren_shotgun = { Damage = 19, Recoil = 2, Range = 25, Falloff = 0.8 },
+	sjogren_shotgun = { Damage = 19, Recoil = 2, Range = 25, Falloff = 0.8 },
     doi_atow_rossrifle = { Damage = 80, Recoil = 1.7, Range = 150, Falloff = 0.1 },
     turner = { Damage = 52, Recoil = 1.95, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
     t20 = { Damage = 45, Recoil = 1.4, AimSpread = 0.004, HorizontalRecoilMod = 0.9, Range = 60, Falloff = 0.25 },
