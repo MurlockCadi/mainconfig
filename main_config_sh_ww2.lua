@@ -1424,8 +1424,8 @@ CW_SIGHTS = {
 }
 
 -- Blocked attachments
-BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish",  "am_slugroundsm37", "am_flechettem37", "am_atow_riot", "am_slugrounds", "am_flechetterounds" }
-
+BLOCKED_ATTACHMENTS = { "md_ins2*", "md_foregrip", "ins2_atow_*", "doi_atow_modernfinish", "am_slugroundsm37", "am_flechettem37", "am_atow_riot", "am_slugrounds", "am_flechetterounds",
+    "md_schmidt_shortdot", "md_acog", "md_acog_fixed", "md_nightforce_nxs", "md_pbs1", "md_microt1", "md_cmore", "md_reflex", "md_trijicon", "md_eotech", "md_aimpoint", "md_elcan", "md_saker" }
 -- Attachment stats
 ATTACHMENT_STATS = {
     doi_atow_m2carbineconv = { FireDelayMult = -0.15, RecoilMult = 0.5, AimSpreadMult = 0.5, MaxSpreadIncMult = 0.6, HipSpreadMult = 0.3 },
