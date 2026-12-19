@@ -1414,7 +1414,7 @@ FLAMETHROWERS = {
 
 -- Binoculars
 BINOCULARS = {
-    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde", "Gred_artisweps_ww2_allied", "Gred_artisweps_ww2_axis" },
+    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde" },
     Range = 1000, -- metres
     MaxMarkers = 40,
 }
@@ -1551,9 +1551,7 @@ LOADOUT_WEAPONS = {
         Fact = "The Marine Corps fighting knife adopted in 1942, best known by its maker's Ka-Bar trademark. The Navy issued it as well." },
     { Class = "doi_atow_brassknuckles", Price = 600, Category = "Melee", Side = "both",
         Fact = "Brass knuckles were common in the trenches of the First World War, and the US Mark I trench knife of 1918 built a knuckle guard into its grip." },
-	 { Class = "gred_artisweps_ww2_allied ", Price = 999999999, Category = "Binoculars", Side = "allies", FreeFor = { "Officer" },
-        Fact = "A Radio that is directly linked to outside fire support." },
-    
+
     -- Axis: primary
     { Class = "doi_atow_k98k", Price = 0, Category = "Rifles", Side = "axis", Default = true,
         Fact = "The Mauser Karabiner 98k, the German army's standard rifle for the whole war. Accurate and robust, and with a scope it armed the German snipers who held up the Allies in Normandy." },
@@ -1609,9 +1607,6 @@ LOADOUT_WEAPONS = {
         Fact = "The folding Klappspaten. The US Army thought so well of it that its M1943 entrenching tool copied the design." },
     { Class = "doi_atow_binocularsde", Price = 1000, Category = "Binoculars", Side = "axis", FreeFor = { "NCO" },
         Fact = "The Dienstglas 6x30, the standard German field glasses, issued to officers, NCOs and observers." },
-	{ Class = "gred_artisweps_ww2_axis", Price = 999999999, Category = "Binoculars", Side = "axis", FreeFor = { "Officer" },
-        Fact = "A Radio that is directly linked to outside fire support." },
-    
 
     -- Grenades
     { Class = "ig_mk2", Price = 1500, Category = "Grenades", Side = "allies",
@@ -1723,20 +1718,20 @@ WEAPON_STATS = {
     -- Anti-tank
     doi_bazooka = { ReloadSpeed = 1.4 },
     doi_panzerschreck = { ReloadSpeed = 1.4 },
-    pzb39 = { ReloadSpeed = 1.4, VehicleDamage = 1500},
-	atr_boys = { ReloadSpeed = 1.4, VehicleDamage = 1500 },
+    pzb39 = { ReloadSpeed = 1.3, VehicleDamage = 1500},
+	atr_boys = { ReloadSpeed = 1.3, VehicleDamage = 1500 },
 	-- Italian
     carcano_1891= { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    mab_38= { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    breda30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    mab_38= { Damage = 34, Recoil = 1, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    breda30 = { Damage = 55, Recoil = 1.7, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     m1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
     glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
     
 	-- Soviet
 	cw_schmosin = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
-    zz_mg24 = { Damage = 55, Recoil = 2, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    cw_ber_avt40 = { Damage = 40, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
+    weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
+    zz_mg24 = { Damage = 55, Recoil = 1.8, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    cw_ber_avt40 = { Damage = 40, Recoil = 1, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
     cw_ber_svt40 = { Damage = 50, Recoil = 1, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.3 },
 
 }
