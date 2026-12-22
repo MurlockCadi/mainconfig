@@ -1474,7 +1474,7 @@ DivisionTypes = {
                 },
             },
             {
-                Name = "Inquisitorial Agent",
+                Name = "Inquisitorial Agent Psyker",
                 Core = true,
                 Models = {"models/muschi/characters/muschi_inq_sombra.mdl"},
                 Weapons = {"cat_custom_boltpistol","cat_custom_chainsword","cat_legacy_plasmapistolpowersword","cat_legacy_boltpistolpowersword"},
@@ -1484,7 +1484,7 @@ DivisionTypes = {
                 PowerShield = true,
 				Medic = true,
 				atomic = true,
-                SpawnWeapons = {"ent_spawner","weapon_cuff_elastic","weapon_fists","playablebagpipe","weapon_murlock_scout_tools","cat_legacy_boltpistolphobos","wep_radio_usa_ww2"},
+                SpawnWeapons = {"ent_spawner","weapon_cuff_elastic","weapon_fists","playablebagpipe","weapon_murlock_scout_tools","drmanhattanswep","wep_radio_usa_ww2"},
                 Prefix = "",
                 EntitySpawner = {
                     {
