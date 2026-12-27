@@ -177,3 +177,4 @@ CRAFTABLE_ITEMS["item_894898"] = 30000 -- Shotpistol tfa
 CRAFTABLE_ITEMS["item_648481"] = 45000 -- Combat Shield & Shotpistol tfa
 CRAFTABLE_ITEMS["item_213660"] = 40000 -- Shotcannon tfa
 CRAFTABLE_ITEMS["item_310359"] = 10000 -- First Aid Kit
+CRAFTABLE_ITEMS["item_111461"] = 20000 -- Lasgun Mk.II ARCCW
