@@ -105,18 +105,20 @@ VEHICLE_ENEMY_MINIMUM = {
     ["1 Super Heavy Tanks"]  = 15,
     ["1 Heavy Tanks"]        = 15,
     ["1 Medium Tanks"]       = 10,
+	["1 Late Medium Tanks"]  = 12,
     ["1 Light Medium Tanks"] = 10,
     ["1 Light Tanks"]        = 10,
     ["1 Tank Destroyers"]    = 10,
 	["Maus"]  = 18,
     ["2 Heavy Tanks"]        = 15,
     ["2 Medium Tanks"]       = 10,
+	["2 Late Medium Tanks"]   = 12,
     ["2 Light Medium Tanks"] = 10,
     ["2 Light Tanks"]        = 10,
     ["2 Tank Destroyers"]    = 10,
 }
 
-TANK_CREW = { Enabled = true, Types = { "1 Light Tanks", "1 Light Medium Tanks", "1 Medium Tanks", "1 Heavy Tanks", "1 Super Heavy Tanks", "1 Tank Destroyers", "2 Light Tanks", "2 Light Medium Tanks", "2 Medium Tanks", "2 Heavy Tanks", "Maus", "2 Tank Destroyers", "2 Armed Mechanized Vehicles" } }
+TANK_CREW = { Enabled = true, Types = { "1 Light Tanks", "1 Light Medium Tanks", "1 Medium Tanks", "1  Late Medium Tanks",  "2  Late Medium Tanks","1 Heavy Tanks", "1 Super Heavy Tanks", "1 Tank Destroyers", "2 Light Tanks", "2 Light Medium Tanks", "2 Medium Tanks", "2 Late Medium Tanks" "2 Heavy Tanks", "Maus", "2 Tank Destroyers", "2 Armed Mechanized Vehicles" } }
 
 VEHICLE_WRECK_TIME = 120
 
@@ -128,7 +130,7 @@ SALVAGE = {
     Supply = {
         ["1 Super Heavy Tanks"] = 300, ["1 Heavy Tanks"] = 150, ["1 Medium Tanks"] = 100, ["1 Light Medium Tanks"] = 80,
         ["1 Tank Destroyers"] = 80, ["1 Light Tanks"] = 60, ["1 Armed Mechanized Vehicles"] = 50, ["Mechanized Vehicles"] = 40,
-		["Maus"] = 400, ["2 Heavy Tanks"] = 150, ["2 Medium Tanks"] = 100, ["2 Light Medium Tanks"] = 80,
+		["Maus"] = 400, ["2 Heavy Tanks"] = 150, ["2 Medium Tanks"] = 100, ["2 Light Medium Tanks"] = 80, ["1 Late Medium Tanks"] = 150, , ["2 Late Medium Tanks"] = 150
         ["2 Tank Destroyers"] = 80, ["2 Light Tanks"] = 60, ["2 Armed Mechanized Vehicles"] = 50,
         ["Mobile Outpost"] = 40, Default = 20,
     },
@@ -148,6 +150,7 @@ RESPAWN_TIMERS_IMPERIUMRP = {
     ["1 Light Medium Tanks"]        = 650,
     ["1 Tank Destroyers"]           = 800,
     ["1 Medium Tanks"]              = 850,
+	["1 Late Medium Tanks"]          = 900,
     ["1 Heavy Tanks"]               = 1900,
     ["1 Super Heavy Tanks"]         = 3600,
     ["Mobile Outpost"]            = 500,
@@ -161,6 +164,7 @@ RESPAWN_TIMERS_IMPERIUMRP = {
     ["2 Light Medium Tanks"]        = 750,
     ["2 Tank Destroyers"]           = 800,
     ["2 Medium Tanks"]              = 850,
+	["2 Late Medium Tanks"]         = 900,
     ["2 Heavy Tanks"]               = 1900,
     ["Maus"]         = 4600,
     ["Mobile Outpost"]            = 500,
@@ -179,6 +183,7 @@ VEHICLE_DAMAGE = {
         ["1 Super Heavy Tanks"]         = 8,
         ["1 Heavy Tanks"]               = 7,
         ["1 Medium Tanks"]              = 6,
+		["1 Late Medium Tanks"]         = 6.6,
         ["1 Light Medium Tanks"]        = 4,
         ["1 Tank Destroyers"]           = 5,
         ["1 Light Tanks"]               = 3,
@@ -188,9 +193,10 @@ VEHICLE_DAMAGE = {
         ["Trucks"]                    = 1,
         ["Small Vehicles"]            = 1,
         ["Motorcycles"]               = 1,
-		["Maus"]         = 8,
+		["Maus"]                        = 8,
         ["2 Heavy Tanks"]               = 6,
         ["2 Medium Tanks"]              = 6,
+		["2 Late Medium Tanks"]         = 6.6,
         ["2 Light Medium Tanks"]        = 4,
         ["2 Tank Destroyers"]           = 5,
         ["2 Light Tanks"]               = 3,
@@ -202,6 +208,7 @@ VEHICLE_DAMAGE = {
         ["1 Heavy Tanks"]               = 2.6,
         ["1 Tank Destroyers"]           = 3,
         ["1 Medium Tanks"]              = 1.8,
+		["1 Late Medium Tanks"]          = 2.2,
         ["1 Light Medium Tanks"]        = 1.5,
         ["1 Armed Mechanized Vehicles"] = 1.4,
         ["1 Light Tanks"]               = 1.2,
@@ -209,6 +216,7 @@ VEHICLE_DAMAGE = {
         ["2 Heavy Tanks"]               = 2.6,
         ["2 Tank Destroyers"]           = 3,
         ["2 Medium Tanks"]              = 1.8,
+		["2 Late Medium Tanks"]         = 2.2,
         ["2 Light Medium Tanks"]        = 1.4,
         ["2 Armed Mechanized Vehicles"] = 1.4,
         ["2 Light Tanks"]               = 1.2,
@@ -217,6 +225,7 @@ VEHICLE_DAMAGE = {
         ["1 Super Heavy Tanks"]         = 8,
         ["1 Heavy Tanks"]               = 6,
         ["1 Medium Tanks"]              = 5,
+	    ["1 Late Medium Tanks"]         = 6,
         ["1 Light Medium Tanks"]        = 4,
         ["1 Tank Destroyers"]           = 4,
         ["1 Light Tanks"]               = 3,
@@ -224,6 +233,7 @@ VEHICLE_DAMAGE = {
 		["Maus"]                        = 7,
         ["2 Heavy Tanks"]               = 6,
         ["2 Medium Tanks"]              = 5,
+		["2 Late Medium Tanks"]         = 6,
         ["2 Light Medium Tanks"]        = 4,
         ["2 Tank Destroyers"]           = 4,
         ["2 Light Tanks"]               = 3,
@@ -239,12 +249,14 @@ VEHICLE_DAMAGE = {
         ["1 Heavy Tanks"]               = 0.65,
         ["1 Tank Destroyers"]           = 0.6,
         ["1 Medium Tanks"]              = 0.6,
+		["1 Late Medium Tanks"]         = 0.6,
         ["1 Armed Mechanized Vehicles"] = 0.6,
 	    ["Light Medium Tanks"]          = 0,4,
 		["Maus"]                        = 0.7,
         ["2 Heavy Tanks"]               = 0.65,
         ["2 Tank Destroyers"]           = 0.6,
         ["2 Medium Tanks"]              = 0.6,
+		["2 Late Medium Tanks"]         = 0.65,
         ["2 Armed Mechanized Vehicles"] = 0.6,
     },
     Fire = 2,
@@ -286,8 +298,8 @@ VEHICLE_SPAWNER = {
         { name = "M10 Wolverine", entityname = "lvs_wheeldrive_m10", type = "1 Tank Destroyers", description = "Open-topped tank destroyer with a 3-inch gun.", certs = { "Tanker", "Anti-Tank" } },
         { name = "M36 Jackson", entityname = "lvs_wheeldrive_m36", type = "1 Tank Destroyers", description = "Tank destroyer with a 90mm gun that can take on the heaviest German armour.", certs = { "Tanker", "Anti-Tank" } },
         { name = "M4A1 Sherman", entityname = "lvs_wheeldrive_m4sherman", type = "1 Medium Tanks", description = "The versatile medium tank. Rounded hull and a 75mm gun.", certs = { "Tanker" } },
-        { name = "M4A3E8 Sherman", entityname = "lvs_wheeldrive_m4a3e8", type = "1 Medium Tanks", description = "The Easy Eight. Improved suspension and a 76mm gun.", certs = { "Tanker" } },
-        { name = "Sherman Firefly", entityname = "lvs_wheeldrive_sherman_firefly", type = "1 Medium Tanks", roles = { "DIVISION_50TH" }, description = "British Sherman with the 17-pounder, the best Allied tank gun of the war.", certs = { "Tanker" } },
+        { name = "M4A3E8 Sherman", entityname = "lvs_wheeldrive_m4a3e8", type = "1 Late Medium Tanks", description = "The Easy Eight. Improved suspension and a 76mm gun.", certs = { "Tanker" } },
+        { name = "Sherman Firefly", entityname = "lvs_wheeldrive_sherman_firefly", type = "1 Late Medium Tanks", roles = { "DIVISION_50TH" }, description = "British Sherman with the 17-pounder, the best Allied tank gun of the war.", certs = { "Tanker" } },
         { name = "M4A3E2 Jumbo", entityname = "lvs_wheeldrive_jumbo", type = "1 Heavy Tanks", description = "Heavily armoured assault Sherman. Slow and tough, with a 76mm gun.", certs = { "Tanker" } },
         { name = "M26 Pershing", entityname = "lvs_wheeldrive_pershing", type = "1 Heavy Tanks", description = "Heavy tank with a 90mm gun, a match for the Tiger.", certs = { "Tanker" } },
         { name = "Crusader", entityname = "lvs_wheeldrive_crusader", type = "1 Light Medium Tanks", roles = { "DIVISION_50TH" }, description = "British cruiser tank. Fast and lightly armoured.", certs = { "Tanker" } },
@@ -312,7 +324,7 @@ VEHICLE_SPAWNER = {
         { name = "StuG IV", entityname = "lvs_wheeldrive_stug4", type = "2 Tank Destroyers", description = "Low assault gun with a long 75mm gun.", certs = { "Tanker", "Anti-Tank" } },
         { name = "Jagdpanther", entityname = "lvs_wheeldrive_jagdpanther", type = "2 Tank Destroyers", description = "Panther chassis with a long 88mm gun. Deadly at range.", certs = { "Tanker", "Anti-Tank" } },
         { name = "Panzer IV F2", entityname = "lvs_wheeldrive_pz4f2", type = "2 Medium Tanks", description = "The workhorse, with a long high-velocity 75mm gun.", certs = { "Tanker" } },
-        { name = "Panther G", entityname = "lvs_wheeldrive_panther", type = "2 Medium Tanks", description = "Sloped armour and a high-velocity 75mm gun.", certs = { "Tanker" } },
+        { name = "Panther G", entityname = "lvs_wheeldrive_panther", type = "2 Late Medium Tanks", description = "Sloped armour and a high-velocity 75mm gun.", certs = { "Tanker" } },
         { name = "Tiger I", entityname = "lvs_wheeldrive_tiger", type = "2 Heavy Tanks", description = "The iconic heavy tank. Thick armour and a powerful 88mm gun.", certs = { "Tanker" } },
         { name = "Tiger II", entityname = "lvs_wheeldrive_tiger2", type = "2 Heavy Tanks", description = "The King Tiger. The heaviest armour and the long 88mm gun.", certs = { "Tanker" } },
         { name = "Maus", entityname = "lvs_wheeldrive_maus", type = "Maus", description = "Super-heavy tank with a 128mm and a coaxial 75mm gun. Very slow, nearly impenetrable.", certs = { "Tanker" } },
@@ -1409,12 +1421,12 @@ WEAPON_HANDLING = {
 -- Flamethrowers
 FLAMETHROWERS = {
     Classes = { "weapon_m2_flamethrower", "weapon_flammenwerfer_35" },
-    Fireproof = {"1 Super Heavy Tanks", "1 Heavy Tanks", "1 Medium Tanks", "1 Light Medium Tanks", "1 Tank Destroyers", "1 Light Tanks", "1 Armed Mechanized Vehicles", "Maus", "2 Heavy Tanks", "2 Medium Tanks", "2 Light Medium Tanks", "2 Tank Destroyers", "2 Light Tanks", "2 Armed Mechanized Vehicles", "Mechanized Vehicles", "Mobile Outpost", "Trucks"},
+    Fireproof = {"1 Super Heavy Tanks", "1 Heavy Tanks", "1 Medium Tanks", "1 Light Medium Tanks", "1 Tank Destroyers", "1 Light Tanks", "1 Armed Mechanized Vehicles", "Maus", "2 Heavy Tanks", "2 Medium Tanks", "2 Light Medium Tanks", "2 Tank Destroyers", "2 Light Tanks", "2 Armed Mechanized Vehicles", "Mechanized Vehicles", "Mobile Outpost", "Trucks", "1 Late Medium Tanks", "2 Late Medium Tanks",},
 }
 
 -- Binoculars
 BINOCULARS = {
-    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde", "Gred_artisweps_ww2_allied", "Gred_artisweps_ww2_axis" },
+    Classes = { "doi_atow_binocularsus", "doi_atow_binocularscw", "doi_atow_binocularsde" },
     Range = 1000, -- metres
     MaxMarkers = 40,
 }
@@ -1551,9 +1563,7 @@ LOADOUT_WEAPONS = {
         Fact = "The Marine Corps fighting knife adopted in 1942, best known by its maker's Ka-Bar trademark. The Navy issued it as well." },
     { Class = "doi_atow_brassknuckles", Price = 600, Category = "Melee", Side = "both",
         Fact = "Brass knuckles were common in the trenches of the First World War, and the US Mark I trench knife of 1918 built a knuckle guard into its grip." },
-	 { Class = "gred_artisweps_ww2_allied ", Price = 999999999, Category = "Binoculars", Side = "allies", FreeFor = { "Officer" },
-        Fact = "A Radio that is directly linked to outside fire support." },
-    
+
     -- Axis: primary
     { Class = "doi_atow_k98k", Price = 0, Category = "Rifles", Side = "axis", Default = true,
         Fact = "The Mauser Karabiner 98k, the German army's standard rifle for the whole war. Accurate and robust, and with a scope it armed the German snipers who held up the Allies in Normandy." },
@@ -1609,9 +1619,6 @@ LOADOUT_WEAPONS = {
         Fact = "The folding Klappspaten. The US Army thought so well of it that its M1943 entrenching tool copied the design." },
     { Class = "doi_atow_binocularsde", Price = 1000, Category = "Binoculars", Side = "axis", FreeFor = { "NCO" },
         Fact = "The Dienstglas 6x30, the standard German field glasses, issued to officers, NCOs and observers." },
-	{ Class = "gred_artisweps_ww2_axis", Price = 999999999, Category = "Binoculars", Side = "axis", FreeFor = { "Officer" },
-        Fact = "A Radio that is directly linked to outside fire support." },
-    
 
     -- Grenades
     { Class = "ig_mk2", Price = 1500, Category = "Grenades", Side = "allies",
@@ -1680,7 +1687,7 @@ WEAPON_STATS = {
     doi_atow_win1907 = { Damage = 45, Recoil = 0.9, AimSpread = 0.0042, HorizontalRecoilMod = 0.85, Range = 50, Falloff = 0.25 },
     doi_atow_owen = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     hyde44 = { Damage = 36, Recoil = 1, AimSpread = 0.016, SpreadPerShot = 0.008, MaxSpreadInc = 0.05, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    doi_atow_lewis = { Damage = 55, Recoil = 1.7, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    doi_atow_lewis = { Damage = 55, Recoil = 1.6, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     m1941 = { Damage = 55, Recoil = 1.75, AimSpread = 0.008, SpreadPerShot = 0.012, MaxSpreadInc = 0.06, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     charlton = { Damage = 55, Recoil = 1.6, AimSpread = 0.008, SpreadPerShot = 0.012, MaxSpreadInc = 0.06, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     doi_atow_m1911a1 = { Damage = 36, Recoil = 1.55, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
@@ -1708,7 +1715,7 @@ WEAPON_STATS = {
     gerat03 = { Damage = 52, Recoil = 1.95, HipSpread = 0.05, MaxSpreadInc = 0.065, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.25 },
     volksturmgewehr = { Damage = 40, Recoil = 1.35, AimSpread = 0.006, SpreadPerShot = 0.012, MaxSpreadInc = 0.06, HorizontalRecoilMod = 0.85, Range = 50, Falloff = 0.25 },
     ermaemp44 = { Damage = 34, Recoil = 0.95, AimSpread = 0.014, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    doi_ws_atow_kp31 = { Damage = 34, Recoil = 1, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    doi_ws_atow_kp31 = { Damage = 34, Recoil = 1.3, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_ws_atow_mp34 = { Damage = 34, Recoil = 1.05, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     doi_atow_c96carbine = { Damage = 34, Recoil = 1.15, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
     stg45 = { Damage = 42, Recoil = 1.35, SpreadPerShot = 0.01, HorizontalRecoilMod = 0.9, Range = 60, Falloff = 0.25 },
@@ -1723,20 +1730,20 @@ WEAPON_STATS = {
     -- Anti-tank
     doi_bazooka = { ReloadSpeed = 1.4 },
     doi_panzerschreck = { ReloadSpeed = 1.4 },
-    pzb39 = { ReloadSpeed = 1.4, VehicleDamage = 1500},
-	atr_boys = { ReloadSpeed = 1.4, VehicleDamage = 1500 },
+    pzb39 = { ReloadSpeed = 1.3, VehicleDamage = 1500},
+	atr_boys = { ReloadSpeed = 1.3, VehicleDamage = 1500 },
 	-- Italian
     carcano_1891= { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    mab_38= { Damage = 34, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
-    breda30 = { Damage = 55, Recoil = 2, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    mab_38= { Damage = 34, Recoil = 1, HorizontalRecoilMod = 0.75, Range = 35, Falloff = 0.3 },
+    breda30 = { Damage = 55, Recoil = 1.7, AimSpread = 0.006, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
     m1934 = { Damage = 28, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
     glisenti = { Damage = 28, Recoil = 0.85, HorizontalRecoilMod = 1, Range = 25, Falloff = 0.3 },
     
 	-- Soviet
 	cw_schmosin = { Damage = 80, Recoil = 1.6, Range = 150, Falloff = 0.1 },
-    weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.35, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
-    zz_mg24 = { Damage = 55, Recoil = 2, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
-    cw_ber_avt40 = { Damage = 40, Recoil = 0.8, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
+    weapon_nik_shpaginthegreat = { Damage = 30, Recoil = 1.2, HorizontalRecoilMod = 0.75, Range = 36, Falloff = 0.3 },
+    zz_mg24 = { Damage = 55, Recoil = 1.8, AimSpread = 0.007, HorizontalRecoilMod = 1.25, Range = 80, Falloff = 0.2 },
+    cw_ber_avt40 = { Damage = 40, Recoil = 1, HorizontalRecoilMod = 1, Range = 36, Falloff = 0.3 },
     cw_ber_svt40 = { Damage = 50, Recoil = 1, HorizontalRecoilMod = 1, Range = 50, Falloff = 0.3 },
 
 }
